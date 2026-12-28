@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Email Spam Detection — Cyber-Shield NLP Classifier Banner">
+  <defs>
+    <clipPath id="outer-clip">
+      <rect x="1" y="1" width="1278" height="358" rx="20"/>
+    </clipPath>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06090f"/>
+      <stop offset="50%" stop-color="#0b111d"/>
+      <stop offset="100%" stop-color="#070a12"/>
+    </linearGradient>
+
+    <linearGradient id="border-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.42"/>
+    </linearGradient>
+
+    <radialGradient id="shield-glow" cx="76%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#10b981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070a10" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="crimson-glow" cx="92%" cy="76%" r="24%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070a10" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="shield-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <linearGradient id="laser-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <filter id="glow-emerald" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glow-crimson" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="dot-matrix" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e2d45" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+    @keyframes dashFlow {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -48; }
+    }
+    @keyframes spinRing {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes laserSweep {
+      0%, 100% { transform: translateY(-42px); opacity: 0.35; }
+      50% { transform: translateY(42px); opacity: 0.95; }
+    }
+    @keyframes pulsePass {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes pulseBlock {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.58; }
+    }
+
+    .stream-in { stroke-dasharray: 8 8; animation: dashFlow 2.4s linear infinite; }
+    .stream-pass { stroke-dasharray: 10 6; animation: dashFlow 2.1s linear infinite; }
+    .stream-spam { stroke-dasharray: 6 6; animation: dashFlow 1.8s linear infinite; }
+    .orbit-ring { transform-box: fill-box; transform-origin: center; animation: spinRing 26s linear infinite; }
+    .laser-bar { animation: laserSweep 3.8s ease-in-out infinite; }
+    .pulse-pass { animation: pulsePass 3s ease-in-out infinite; }
+    .pulse-block { animation: pulseBlock 2.6s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#outer-clip)">
+    <rect x="0" y="0" width="1280" height="360" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="1280" height="360" fill="url(#dot-matrix)"/>
+    <rect x="0" y="0" width="1280" height="360" fill="url(#shield-glow)"/>
+    <rect x="0" y="0" width="1280" height="360" fill="url(#crimson-glow)"/>
+
+    <!-- Subtle top bar accent -->
+    <rect x="64" y="34" width="132" height="2" rx="1" fill="url(#title-grad)" opacity="0.9"/>
+
+    <!-- LEFT TYPOGRAPHY ZONE -->
+    <g>
+      <rect x="64" y="54" width="296" height="28" rx="14" fill="#0d1b2a" stroke="#10b981" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="81" cy="68" r="3.5" fill="#10b981" filter="url(#glow-emerald)"/>
+      <text x="94" y="72.5" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#6ee7b7">NLP MESSAGE SHIELD · CLASSIFIER</text>
+
+      <text x="64" y="142" class="sans" font-size="48" font-weight="800" letter-spacing="-1.1" fill="#f8fafc">Email Spam <tspan fill="url(#title-grad)">Detection</tspan></text>
+
+      <text x="66" y="180" class="sans" font-size="17" font-weight="400" fill="#94a3b8">Supervised NLP filtering pipeline benchmarking Naive Bayes,</text>
+      <text x="66" y="205" class="sans" font-size="17" font-weight="400" fill="#94a3b8">XGBoost, Voting Ensembles &amp; imbalance resampling strategies.</text>
+
+      <line x1="66" y1="236" x2="626" y2="236" stroke="#1b2a40" stroke-width="1"/>
+
+      <!-- Metric Cards -->
+      <g transform="translate(64, 258)">
+        <rect x="0" y="0" width="136" height="52" rx="10" fill="#0b1322" stroke="#10b981" stroke-opacity="0.4" stroke-width="1"/>
+        <text x="15" y="20" class="mono" font-size="10" letter-spacing="1.2" fill="#8395ad">ACCURACY</text>
+        <text x="15" y="40" class="mono" font-size="18" font-weight="700" fill="#34d399">98.65%</text>
+
+        <rect x="148" y="0" width="136" height="52" rx="10" fill="#0b1322" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
+        <text x="163" y="20" class="mono" font-size="10" letter-spacing="1.2" fill="#8395ad">ROC-AUC</text>
+        <text x="163" y="40" class="mono" font-size="18" font-weight="700" fill="#38bdf8">98.46%</text>
+
+        <rect x="296" y="0" width="132" height="52" rx="10" fill="#0b1322" stroke="#a78bfa" stroke-opacity="0.38" stroke-width="1"/>
+        <text x="311" y="20" class="mono" font-size="10" letter-spacing="1.2" fill="#8395ad">F1-SCORE</text>
+        <text x="311" y="40" class="mono" font-size="18" font-weight="700" fill="#c4b5fd">95.21%</text>
+
+        <rect x="440" y="0" width="138" height="52" rx="10" fill="#0b1322" stroke="#f43f5e" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="455" y="20" class="mono" font-size="10" letter-spacing="1.2" fill="#8395ad">PRECISION</text>
+        <text x="455" y="40" class="mono" font-size="18" font-weight="700" fill="#fb7185">97.20%</text>
+      </g>
+    </g>
+
+    <!-- RIGHT CYBER-SHIELD NLP PIPELINE ARTWORK -->
+    <g transform="translate(692, 34)">
+      <!-- Outer Subtle Frame -->
+      <rect x="0" y="0" width="530" height="292" rx="16" fill="#09101c" fill-opacity="0.86" stroke="#1b2b44" stroke-width="1.2"/>
+
+      <!-- Top Header Strip -->
+      <text x="22" y="28" class="mono" font-size="10.5" letter-spacing="1.4" fill="#64748b">TOKEN VECTOR FILTER // BERNOULLI NB + RUS</text>
+      <line x1="20" y1="40" x2="510" y2="40" stroke="#17243a" stroke-width="1"/>
+
+      <!-- INCOMING TOKENIZED ENVELOPE PACKETS (Left Column) -->
+      <g transform="translate(24, 72)">
+        <!-- Packet 1 -->
+        <rect x="0" y="0" width="114" height="44" rx="8" fill="#0e1a2d" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M 12 14 L 22 22 L 32 14 M 12 14 H 32 V 30 H 12 Z" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linejoin="round"/>
+        <text x="42" y="20" class="mono" font-size="9.5" font-weight="600" fill="#e2e8f0">MSG #01</text>
+        <text x="42" y="33" class="mono" font-size="8.5" fill="#64748b">[0,1,0,1,1]</text>
+
+        <!-- Packet 2 -->
+        <rect x="0" y="58" width="114" height="44" rx="8" fill="#0e1a2d" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M 12 72 L 22 80 L 32 72 M 12 72 H 32 V 88 H 12 Z" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linejoin="round"/>
+        <text x="42" y="78" class="mono" font-size="9.5" font-weight="600" fill="#e2e8f0">MSG #02</text>
+        <text x="42" y="91" class="mono" font-size="8.5" fill="#64748b">[1,0,1,1,0]</text>
+
+        <!-- Packet 3 -->
+        <rect x="0" y="116" width="114" height="44" rx="8" fill="#18101c" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="1"/>
+        <path d="M 12 130 L 22 138 L 32 130 M 12 130 H 32 V 146 H 12 Z" fill="none" stroke="#fb7185" stroke-width="1.3" stroke-linejoin="round"/>
+        <text x="42" y="136" class="mono" font-size="9.5" font-weight="600" fill="#fecdd3">MSG #03</text>
+        <text x="42" y="149" class="mono" font-size="8.5" fill="#fb7185">FREE WIN!</text>
+      </g>
+
+      <!-- Incoming Signal Paths into Shield -->
+      <g fill="none" stroke-width="1.8">
+        <path d="M 138 94 C 170 94, 178 148, 206 154" stroke="#38bdf8" stroke-opacity="0.7" class="stream-in"/>
+        <path d="M 138 152 L 204 162" stroke="#38bdf8" stroke-opacity="0.8" class="stream-in"/>
+        <path d="M 138 210 C 170 210, 178 176, 206 172" stroke="#f43f5e" stroke-opacity="0.75" class="stream-spam"/>
+      </g>
+
+      <!-- CENTRAL CYBER-SHIELD CORE -->
+      <g transform="translate(268, 162)">
+        <!-- Rotating dashed scanner ring -->
+        <circle cx="0" cy="0" r="68" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="6 7" class="orbit-ring"/>
+        <circle cx="0" cy="0" r="56" fill="#0b1829" stroke="#1e3a5f" stroke-width="1"/>
+
+        <!-- Geometric Shield Vector -->
+        <path d="M 0 -44 L 36 -28 V 4 C 36 28, 18 42, 0 50 C -18 42, -36 28, -36 4 V -28 Z" fill="#0a1f33" stroke="url(#shield-stroke)" stroke-width="2.2" filter="url(#glow-emerald)"/>
+
+        <!-- Inner Shield Core Mesh -->
+        <path d="M 0 -28 L 22 -18 V 2 C 22 17, 11 27, 0 33 C -11 27, -22 17, -22 2 V -18 Z" fill="#102940" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+
+        <!-- Center NB Icon Check / Filter Glyph -->
+        <text x="0" y="5" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#e0f2fe">NB</text>
+        <text x="0" y="20" text-anchor="middle" class="mono" font-size="8" letter-spacing="0.8" fill="#34d399">FILTER</text>
+
+        <!-- Horizontal Animated Laser Scan Beam across Shield -->
+        <rect x="-42" y="-1.5" width="84" height="3" rx="1.5" fill="#38bdf8" class="laser-bar" filter="url(#glow-emerald)"/>
+      </g>
+
+      <!-- Outgoing Split Paths (Pass vs Intercept) -->
+      <g fill="none" stroke-width="2.1">
+        <!-- Upper Emerald Pass Path -->
+        <path d="M 334 146 C 356 146, 360 112, 386 112" stroke="#10b981" class="stream-pass" filter="url(#glow-emerald)"/>
+        <!-- Lower Crimson Spam Intercept Path -->
+        <path d="M 334 178 C 356 178, 360 212, 386 212" stroke="#f43f5e" class="stream-spam" filter="url(#glow-crimson)"/>
+      </g>
+
+      <!-- RIGHT OUTPUT STATUS CARDS -->
+      <!-- HAM / PASS Card -->
+      <g transform="translate(382, 82)" class="pulse-pass">
+        <rect x="0" y="0" width="132" height="62" rx="10" fill="#07211a" stroke="#10b981" stroke-width="1.3"/>
+        <circle cx="20" cy="22" r="7" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1.3"/>
+        <path d="M 16.8 22 L 19.2 24.5 L 23.6 19.5" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="34" y="26" class="mono" font-size="11.5" font-weight="700" fill="#34d399">HAM PASS</text>
+        <text x="14" y="47" class="mono" font-size="9.5" fill="#a7f3d0">4,516 clean · 87%</text>
+      </g>
+
+      <!-- SPAM / INTERCEPT Card -->
+      <g transform="translate(382, 180)" class="pulse-block">
+        <rect x="0" y="0" width="132" height="62" rx="10" fill="#230b14" stroke="#f43f5e" stroke-width="1.3"/>
+        <circle cx="20" cy="22" r="7" fill="#f43f5e" fill-opacity="0.2" stroke="#f43f5e" stroke-width="1.3"/>
+        <path d="M 17 19 L 23 25 M 23 19 L 17 25" fill="none" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+        <text x="34" y="26" class="mono" font-size="11.5" font-weight="700" fill="#fb7185">BLOCKED</text>
+        <text x="14" y="47" class="mono" font-size="9.5" fill="#fecdd3">653 spam · 13%</text>
+      </g>
+
+      <!-- Bottom Telemetry Strip -->
+      <text x="22" y="274" class="mono" font-size="9.5" letter-spacing="1.0" fill="#73859e">UCI SMS COLLECTION · 5,169 DEDUPLICATED SAMPLES · STREAMLIT READY</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1278" height="358" rx="20" fill="none" stroke="url(#border-sheen)" stroke-width="1.5"/>
+</svg>
