@@ -1,10 +1,12 @@
+from pathlib import Path
+
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.naive_bayes import MultinomialNB
 import streamlit as st
 
-data = pd.read_csv(r"C:\Users\moham\OneDrive\Desktop\AMIT Final Project\spam.csv", encoding='ISO-8859-1')
+data = pd.read_csv(Path(__file__).parent / "Data" / "spam.csv", encoding='ISO-8859-1')
 data.drop_duplicates(inplace=True)
 
 mess = data['v2']

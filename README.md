@@ -111,6 +111,7 @@ Email_Spam_Detection/
 │   └── banner.svg                 # Animated hero banner
 ├── spam_email_project.ipynb       # Full NLP benchmark & imbalance-study notebook
 ├── spam.py                        # Streamlit interactive message classifier
+├── requirements.txt               # Python dependencies
 ├── LICENSE                        # MIT License
 └── README.md
 ```
@@ -129,7 +130,7 @@ cd Email_Spam_Detection
 ### 2. Install Dependencies
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn nltk lazypredict xgboost imbalanced-learn streamlit joblib
+pip install -r requirements.txt
 ```
 
 ### 3. Run the Experiment Notebook
@@ -140,11 +141,7 @@ jupyter notebook spam_email_project.ipynb
 
 ### 4. Run the Streamlit Classifier or Load the Saved Pipeline
 
-> [!NOTE]
-> Both `spam.py` and cell 3 of `spam_email_project.ipynb` reference a local development file path for `spam.csv`. Update that path to `"Data/spam.csv"` before running locally on another machine, or load `Model/spam_classifier.pkl` directly as shown below.
-
 ```bash
-# Launch the Streamlit UI (after pointing spam.py to Data/spam.csv)
 streamlit run spam.py
 ```
 
