@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Email Spam Detection — Cyber-Shield NLP Classifier Banner" width="100%" />
+  <img src="docs/banner.svg" alt="Messages arrive, the words that give spam away light up, and each message is stamped spam or not spam" width="100%" />
 </p>
 
 <p align="center">
