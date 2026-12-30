@@ -19,6 +19,7 @@
 </h3>
 
 <p align="center">
+  <a href="https://mohamedrefaee.vercel.app/#work"><strong>Try it in your browser</strong></a> ·
   <a href="#nlp-classification-pipeline">Pipeline</a> ·
   <a href="#dataset-profile">Dataset</a> ·
   <a href="#model-benchmarks">Benchmarks</a> ·
