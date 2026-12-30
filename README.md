@@ -96,7 +96,7 @@ All experiments below were evaluated on the same **1,034 held-out test messages*
 | :--- | :--- |
 | **`spam_email_project.ipynb`** | Complete 88-cell experimentation notebook: EDA, NLTK tokenization stats, `CountVectorizer`, `LazyClassifier`, 5-fold `GridSearchCV`, SMOTE vs. RandomUnderSampler comparisons, ROC curves, and confusion matrices. |
 | **`Model/spam_classifier.pkl`** | Pre-serialized scikit-learn `Pipeline` combining `TfidfVectorizer(stop_words='english')` → `MultinomialNB()`, loadable directly via `joblib.load`. |
-| **`spam.py`** | Lightweight Streamlit web interface (`CountVectorizer(stop_words='english')` + `MultinomialNB`) for real-time single-message classification as **SPAM** or **NOT SPAM**. |
+| **`spam.py`** | Lightweight Streamlit web interface (`CountVectorizer(stop_words='english')` + `MultinomialNB`) for real-time single-message classification as spam or not spam. |
 
 ---
 

@@ -26,20 +26,17 @@ def predict(message):
     return result[0]
 
 st.set_page_config(page_title="Spam Detector", layout="centered")
-st.markdown("<h1 style='text-align: center; color: #2E7D32;'>Spam Message Detector</h1>", unsafe_allow_html=True)
-st.markdown(
-    "<p style='text-align: center;'>This application uses a machine learning model to classify messages as <strong>Spam</strong> or <strong>Not Spam</strong>.</p>",
-    unsafe_allow_html=True
-)
+st.title("Spam Message Detector")
+st.write("Paste a message to check whether it looks like spam. It is compared with a set of labelled messages.")
 
-input_mess = st.text_input('Enter your message:')
+input_mess = st.text_input('Message')
 
-if st.button('Detect'):
+if st.button('Check message'):
     if input_mess.strip() == "":
-        st.warning("Please enter a message to analyze.")
+        st.warning("Enter a message first")
     else:
         output = predict(input_mess)
         if output.lower() == "spam":
-            st.error("This message is classified as SPAM.")
+            st.error("This looks like spam")
         else:
-            st.success("This message is classified as NOT SPAM.")
+            st.success("This does not look like spam")
